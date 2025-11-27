@@ -10,19 +10,6 @@ All computations are performed using geometric methods, RANSAC-based plane fitti
 
 ---
 
-## Project Structure
-
-.
-├── main.py                  # Main Python script
-├── results.csv              # Per-frame angles and visible areas
-├── axis.txt                 # Estimated axis of rotation (camera frame)
-├── frame_analysis/          # Output visualization images
-├── depth/                   # ROS bag containing depth images
-├── Approach_Document.pdf   # Algorithm and methodology description
-└── README.md                # This file
-
----
-
 ## Requirements
 
 This project is designed to run inside a Docker container with ROS2 support. The key dependencies include:
